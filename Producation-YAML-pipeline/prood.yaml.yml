@@ -1,4 +1,4 @@
-pool: Station-testing-pool 
+pool: Station-testing-pool
 
 stages:
   - stage: validate
